@@ -4,54 +4,207 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio</title>
+    <title>Luan Ribeiro — Software Engineer Portfolio</title>
     <link rel="stylesheet" href="./styles/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <header class="cabecalho">
         <nav class="cabecalho__menu">
-            <a class="cabecalho__menu__links" href="index.html">Home</a>
-            <a class="cabecalho__menu__links" href="about.html">Sobre mim</a>
+            <a class="cabecalho__logo" href="#home">&lt;luan.r /&gt;</a>
+            <ul class="cabecalho__menu__links">
+                <li><a class="cabecalho__link" href="#home">Início</a></li>
+                <li><a class="cabecalho__link" href="#projects">Projetos</a></li>
+                <li><a class="cabecalho__link" href="#skills">Habilidades</a></li>
+                <li><a class="cabecalho__link" href="#about">Sobre Mim</a></li>
+                <li><a class="cabecalho__link" href="#contact">Contato</a></li>
+            </ul>
         </nav>
     </header>
 
-    <main class="main">
-        <section class="main__texto">
-            <h1 class="main__texto__titulo">Eleve seu negócio digital a outro nível <strong class="DestaqueTitulo">com um Front-end de qualidade!</strong></h1>
-            <h4 class = "main__texto__paragrafo">Olá! Sou Joana Santos, desenvolvedora Front-end com especialidade em React, HTML e CSS. Ajudo pequenos
-                negócios e designers a colocarem em prática boas ideias. Vamos conversar?</h4>
-            <div class="main__link">
-
-                <h3 class="main__link__texto">Acesse minhas redes:</h3>
-
-                <a 
-                    class="main__link__botao" href="https://github.com" target="_blank">
-                    <img src="./assets/github.png" alt="Logo do github">
-                    Github
-                </a>
-
-                <a 
-                    class="main__link__botao" href="https://www.linkedin.com" target="_blank">
-                    <img src="./assets/linkedin.png" alt="Logo do linkendin">
-                    Linkedin
-                </a>
-
-                <a 
-                    class="main__link__botao" href="https://www.twitch.tv" target="_blank">
-                    <img src="./assets/twitch.png" alt="Logo da twitch">
-                    Twitch
-                </a>
+    <main class="container">
+        <!-- HERO SECTION -->
+        <section id="home" class="hero">
+            <div class="hero__info">
+                <span class="hero__subtitle">Estudante de Ciência da Computação @ UnB</span>
+                <h1 class="hero__title">Construindo APIs Escaláveis e Sistemas de Baixo Nível.</h1>
+                <p class="hero__description">Olá! Sou o Luan Ribeiro. Foco meus estudos na otimização de sistemas, arquitetura de software de alta performance e engenharia de backend com Java, C++ e Python.</p>
+                <div class="hero__socials">
+                    <a class="btn btn--primary" href="#projects">Ver Projetos</a>
+                    <a class="btn btn--secondary" href="#contact">Entrar em Contato</a>
+                </div>
             </div>
-            
+            <div class="hero__illustration">
+                <!-- SVG Iluminado representando console de código -->
+                <svg width="340" height="280" viewBox="0 0 340 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="340" height="280" rx="12" fill="#131A2C" stroke="#10B981" stroke-width="2"/>
+                    <circle cx="20" cy="20" r="6" fill="#EF4444"/>
+                    <circle cx="40" cy="20" r="6" fill="#F59E0B"/>
+                    <circle cx="60" cy="20" r="6" fill="#10B981"/>
+                    <path d="M15 50H325" stroke="#10B981" stroke-opacity="0.2" stroke-width="2"/>
+                    
+                    <!-- Código Simulado -->
+                    <text x="25" y="80" fill="#94A3B8" font-family="monospace" font-size="12">#include &lt;iostream&gt;</text>
+                    <text x="25" y="100" fill="#94A3B8" font-family="monospace" font-size="12">using namespace std;</text>
+                    
+                    <text x="25" y="130" fill="#10B981" font-family="monospace" font-size="12">int main() {</text>
+                    <text x="45" y="150" fill="#E2E8F0" font-family="monospace" font-size="12">CPU riscv_cpu;</text>
+                    <text x="45" y="170" fill="#E2E8F0" font-family="monospace" font-size="12">riscv_cpu.load_bin("code.bin");</text>
+                    
+                    <text x="45" y="200" fill="#F59E0B" font-family="monospace" font-size="12">while (riscv_cpu.running) {</text>
+                    <text x="65" y="220" fill="#10B981" font-family="monospace" font-size="12">riscv_cpu.step();</text>
+                    <text x="45" y="240" fill="#F59E0B" font-family="monospace" font-size="12">}</text>
+                    
+                    <text x="45" y="260" fill="#10B981" font-family="monospace" font-size="12">return 0;</text>
+                    <text x="25" y="270" fill="#10B981" font-family="monospace" font-size="12">}</text>
+                </svg>
+            </div>
         </section>
-        <img class="main__imagem" src="./assets/Imagem.png">
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2 class="section-title">Projetos em Destaque</h2>
+            <div class="projects__grid">
+                <!-- PROJETO 1 -->
+                <article class="project-card">
+                    <div>
+                        <h3 class="project-card__title">🌳 Urban Canopy AI</h3>
+                        <p class="project-card__desc">MLOps e detecção de copas de árvores em tempo real usando YOLOv8. O modelo foi otimizado para ONNX para inferência em CPU (latência < 70ms) com interface web interativa em Streamlit.</p>
+                        <div class="project-card__tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">YOLOv8</span>
+                            <span class="tag">ONNX Runtime</span>
+                            <span class="tag">Streamlit</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                    <a class="project-card__link" href="https://github.com/ineblinavel/Projeto-IAA" target="_blank">Inspecionar Código →</a>
+                </article>
+
+                <!-- PROJETO 2 -->
+                <article class="project-card">
+                    <div>
+                        <h3 class="project-card__title">💹 Agregador de Investimentos API</h3>
+                        <p class="project-card__desc">API RESTful completa de finanças corporativas. Implementa controle de usuários JWT com chaves RSA assimétricas, integração em tempo real de cotações, Spring Cache e resiliência com Resilience4j.</p>
+                        <div class="project-card__tags">
+                            <span class="tag">Java 21</span>
+                            <span class="tag">Spring Boot 3</span>
+                            <span class="tag">JWT / RSA</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">Resilience4j</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                    <a class="project-card__link" href="https://github.com/ineblinavel/AgregadorDeInvestimentos" target="_blank">Inspecionar Código →</a>
+                </article>
+
+                <!-- PROJETO 3 -->
+                <article class="project-card">
+                    <div>
+                        <h3 class="project-card__title">💻 Simulador RISC-V RV32I</h3>
+                        <p class="project-card__desc">Simulador completo de hardware e arquitetura de CPU escrito em C++. Suporta a execução do subconjunto básico de instruções de inteiros RV32I, gerência de memória e testes diferenciais com o RARS.</p>
+                        <div class="project-card__tags">
+                            <span class="tag">C++</span>
+                            <span class="tag">Assembly</span>
+                            <span class="tag">Makefile</span>
+                            <span class="tag">Differential Testing</span>
+                        </div>
+                    </div>
+                    <a class="project-card__link" href="https://github.com/ineblinavel/Simulador-RiscV" target="_blank">Inspecionar Código →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h2 class="section-title">Habilidades & Tecnologias</h2>
+            <div class="skills__grid">
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="40" alt="C" />
+                    <span class="skill-item__name">C</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="40" alt="C++" />
+                    <span class="skill-item__name">C++</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" alt="Java" />
+                    <span class="skill-item__name">Java</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="40" alt="Spring" />
+                    <span class="skill-item__name">Spring Boot</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" alt="Python" />
+                    <span class="skill-item__name">Python</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" />
+                    <span class="skill-item__name">TypeScript</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" alt="Docker" />
+                    <span class="skill-item__name">Docker</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL" />
+                    <span class="skill-item__name">PostgreSQL</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" width="40" alt="Neovim" />
+                    <span class="skill-item__name">Neovim</span>
+                </div>
+                <div class="skill-item">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="40" alt="Linux" />
+                    <span class="skill-item__name">Linux</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about__content">
+                <div class="about__text">
+                    <p>Sou estudante de graduação em <strong>Ciência da Computação</strong> pela <strong>Universidade de Brasília (UnB)</strong>, cursando atualmente o 6º semestre.</p>
+                    <p>Atuo como <strong>tutor acadêmico</strong>, lecionando e auxiliando alunos em lógica de programação e algoritmos estruturados. Tenho grande entusiasmo pela base lógica do baixo nível — compiladores, arquitetura de CPU, simuladores de hardware e otimização de memória.</p>
+                    <p>Ao mesmo tempo, utilizo práticas e tecnologias modernas de mercado para a construção de APIs robustas no ecossistema Spring Boot, banco de dados relacionais e implantação de pipelines MLOps conteinerizados. Busco aplicar rigor técnico e performance em problemas reais de infraestrutura de software.</p>
+                </div>
+                <div class="about__terminal">
+                    <div class="terminal__header">
+                        <span class="terminal__dot terminal__dot--red"></span>
+                        <span class="terminal__dot terminal__dot--yellow"></span>
+                        <span class="terminal__dot terminal__dot--green"></span>
+                    </div>
+                    <div class="terminal__body">
+                        <p>&gt; neofetch</p>
+                        <p><strong>Host:</strong> ineblinavel@luan-pc</p>
+                        <p><strong>OS:</strong> Ubuntu 24.04 LTS</p>
+                        <p><strong>Uptime:</strong> 6 semestres @ UnB</p>
+                        <p><strong>Shell:</strong> Spring Boot / C++ / Python</p>
+                        <p><strong>IDE:</strong> Neovim</p>
+                        <p><strong>Status:</strong> Buscando Estágio / Júnior 🟢</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" style="border-bottom: none;">
+            <h2 class="section-title">Contato</h2>
+            <p style="color: var(--color-text-sub); margin-bottom: 2rem; font-size: 1.1rem;">Sinta-se à vontade para entrar em contato comigo para oportunidades, dúvidas ou colaborações!</p>
+            <div class="hero__socials">
+                <a class="btn btn--primary" href="https://www.linkedin.com/in/luan-ribeiro-2b3b52228/" target="_blank">LinkedIn</a>
+                <a class="btn btn--secondary" href="mailto:luanribeiro.unb@gmail.com">E-mail</a>
+                <a class="btn btn--secondary" href="https://github.com/ineblinavel" target="_blank">GitHub</a>
+            </div>
+        </section>
     </main>
+
     <footer class="rodape">
-        <p>Desenvolvido por Luan Ribeiro</p>
+        <p>Desenvolvido por <a class="rodape__link" href="https://github.com/ineblinavel">Luan Ribeiro</a></p>
+        <p>&copy; 2026. Todos os direitos reservados.</p>
     </footer>
 </body>
 
