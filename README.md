@@ -5,7 +5,7 @@ Este repositório contém o código-fonte do meu portfólio pessoal e profission
 O site foi desenvolvido do zero com foco em performance, acessibilidade e estética moderna (Tema Escuro com acentos em Verde-Esmeralda), utilizando apenas **HTML5 e CSS3 nativos**.
 
 ### 🔗 Acesse o Site Online:
-👉 [**https://ineblinavel.github.io/Portifolio/**](https://ineblinavel.github.io/Portifolio/)
+👉 [**https://ineblinavel.github.io/Portfolio/**](https://ineblinavel.github.io/Portfolio/)
 
 ---
 
