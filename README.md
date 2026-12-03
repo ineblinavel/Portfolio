@@ -23,4 +23,4 @@ O site foi desenvolvido do zero com foco em performance, acessibilidade e estét
 
 * `index.html`: Página única (SPA) contendo as seções de Início, Projetos, Habilidades, Sobre Mim e Contato.
 * `styles/style.css`: Folha de estilo contendo as definições de grid, variáveis de cores e layouts de responsividade.
-* `assets/`: Pasta contendo assets estáticos secundários.
+* `assets/`: Imagem de prévia usada ao compartilhar o link (`og-image.png`).
